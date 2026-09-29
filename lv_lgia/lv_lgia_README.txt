@@ -26,6 +26,15 @@ The validation results in both post-processing and real-time modes indicate that
 
 *  lv_lgia_lv14.tif
 
+### ETRS89-LVA [LKS-2020] (EPSG:10304) -> Latvia 2000 height (EPSG:7700)
+
+*Source*: [Latvian Geospatial Information Agency](https://www.lgia.gov.lv/lv/latvijas-kvazigeoida-modelis-lv142020)
+*Format*: GeoTIFF converted from GRI by included bash script
+*License*: CC-BY 4.0.
+*Horizontal CRS*: ETRS89-LVA [LKS-2020] (EPSG:10304)
+
+*  lv_lgia_LV14_2020.tif
+
 ### LKS-92 (EPSG:4661) -> LKS-2020 (EPSG:10305)
 
 *Source*: [Latvian Geospatial Information Agency](https://www.lgia.gov.lv/en/node/1384)
