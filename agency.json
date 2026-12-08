@@ -60,6 +60,12 @@
         "url": "https://www.igac.gov.co/"
     },
     {
+        "id": "cy_dls",
+        "country": "Cyprus",
+        "agency":"Department of Lands and Surveys",
+        "url": "https://portal.dls.moi.gov.cy/"
+    },
+    {
         "id": "cz_cuzk",
         "country": "Czech Republic",
         "agency":"ČÚZK",

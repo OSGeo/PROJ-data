@@ -27,6 +27,7 @@ set(CPACK_SOURCE_INSTALLED_DIRECTORIES
     "${CMAKE_CURRENT_SOURCE_DIR}/ca_que_mern/" "."
     "${CMAKE_CURRENT_SOURCE_DIR}/ch_swisstopo/" "."
     "${CMAKE_CURRENT_SOURCE_DIR}/co_igac/" "."
+    "${CMAKE_CURRENT_SOURCE_DIR}/cy_dls/" "."
     "${CMAKE_CURRENT_SOURCE_DIR}/cz_cuzk/" "."
     "${CMAKE_CURRENT_SOURCE_DIR}/de_adv/" "."
     "${CMAKE_CURRENT_SOURCE_DIR}/de_bkg/" "."
